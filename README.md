@@ -1,16 +1,17 @@
-# React + Vite
+# 家教隨堂測驗系統（tutor-quiz）
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+給家教課使用的隨堂測驗網頁：建立學生、出題（支援數學公式與圖片）、上課時開啟測驗並控制答案顯示。
 
-Currently, two official plugins are available:
+## 技術
+- 前端：React + Vite，部署在 Vercel
+- 後端：Supabase（Auth、Postgres + RLS、Storage）
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 本機開發
+```powershell
+npm install
+npm run dev
+```
+需要 `.env.local`（格式見 `.env.example`）。
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 資料庫
+`supabase/` 內的 SQL 依編號順序在 Supabase SQL Editor 執行。
